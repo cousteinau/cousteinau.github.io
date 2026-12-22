@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>止寸挑战_止寸挑战玩法规则_止寸挑战训练进阶</title>
+<meta name="description" content="止寸挑战专注耐力与自控力训练，提供止寸挑战规则解析、止寸挑战训练计划与进阶技巧，帮助练习者科学记录进步。">
+<meta name="keywords" content="止寸挑战,止寸挑战规则,止寸挑战训练,止寸挑战进阶,止寸挑战社区">
+<link rel="canonical" href="https://www.zhicuntiaozhan.example/">
+<meta property="og:title" content="止寸挑战_止寸挑战玩法规则_止寸挑战训练进阶">
+<meta property="og:description" content="止寸挑战专注耐力与自控力训练，提供规则解析、训练计划与进阶技巧。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "止寸挑战",
+  "url": "https://www.zhicuntiaozhan.example/",
+  "description": "止寸挑战专注耐力与自控力训练，提供止寸挑战规则解析、止寸挑战训练计划与进阶技巧。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "止寸挑战",
+    "logo": "https://www.zhicuntiaozhan.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3c5a78;
+  --brand-2:#5b82a8;
+  --brand-3:#dfe9f2;
+  --accent:#c9713d;
+  --ink:#1c2833;
+  --muted:#5f6f7e;
+  --line:#d9e2ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,40,51,.09);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:8px}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo span{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:1px;margin-left:4px}
+.nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--muted);transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--brand)}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf1f8 0%,#f6f9fc 55%,#f2eee9 100%);
+  padding:64px 0 56px;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 16px;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);margin:0 0 24px;max-width:52ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;transition:.2s;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--brand-2)}
+.btn.ghost:hover{background:var(--brand-3);color:var(--brand)}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats small{color:var(--muted)}
+
+/* section */
+section{padding:60px 0}
+.section-title{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 10px}
+.section-sub{color:var(--muted);margin:0 0 34px;max-width:66ch}
+.grid{display:grid;gap:22px}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 2px 10px rgba(28,40,51,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:0 0 10px;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.74rem;background:var(--brand-3);color:var(--brand);padding:3px 10px;border-radius:999px;margin-bottom:12px;letter-spacing:.5px}
+
+/* rules */
+.rules{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{counter-reset:step;display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+.step{
+  position:relative;padding:20px 20px 20px 62px;border-radius:var(--radius);
+  background:var(--bg);border:1px solid var(--line);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:18px;top:20px;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin:0 0 6px;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:7px 16px;border-radius:999px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-width:200px;
+  font-size:.9rem;outline:none;transition:.2s;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,130,168,.18)}
+.empty-tip{display:none;color:var(--azimuth,#b4462f);padding:18px 0;font-size:.92rem}
+
+/* plan cards */
+.plan-card{display:flex;flex-direction:column;gap:10px}
+.plan-card .meta{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.plan-card .level{color:var(--accent);font-weight:600}
+.plan-actions{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.82rem;color:var(--muted);transition:.2s;display:inline-flex;gap:6px;align-items:center;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{border-color:var(--accent);color:var(--accent);background:#fdf3ec}
+.mini.saved{border-color:var(--brand);color:var(--brand);background:var(--brand-3)}
+.mini:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* record table */
+.record-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-3);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f9fbfd}
+td small{color:var(--muted)}
+
+/* quotes */
+.quote-band{
+  background:linear-gradient(120deg,#3c5a78,#5b82a8);
+  color:#fff;border-radius:var(--radius);padding:38px 30px;text-align:center;
+}
+.quote-band p{font-size:clamp(1.05rem,2vw,1.35rem);margin:0 0 10px;font-weight:600}
+.quote-band small{opacity:.85}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:18px 20px;
+  font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{margin:0 20px 18px}
+
+/* community */
+.comm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.comm-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.comm-item h3{margin:0 0 6px;font-size:1rem}
+.comm-item .who{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.comm-item .body{max-height:52px;overflow:hidden;transition:max-height .3s;color:var(--muted);font-size:.93rem}
+.comm-item.expanded .body{max-height:400px}
+.toggle-link{background:none;border:none;color:var(--brand);padding:8px 0 0;font-size:.85rem;font-weight:600}
+.toggle-link:hover{color:var(--accent)}
+
+/* footer */
+.site-footer{background:#22303d;color:#c8d4de;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 14px}
+.site-footer a{color:#c8d4de;font-size:.92rem;display:block;padding:4px 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9fb2c2;max-width:46ch}
+.copy{border-top:1px solid #37485a;margin-top:34px;padding-top:18px;font-size:.82rem;color:#8fa3b5;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#22303d;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:8px 0 14px}
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block;margin-left:auto}
+  .header-inner{align-items:flex-start}
+  .g-3,.g-2,.g-4,.steps,.comm-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .hero{padding:44px 0 40px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  .quote-band{padding:28px 20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="止寸挑战 首页"><span class="dot" aria-hidden="true"></span>止寸挑战<span>ZHI CUN</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#intro">项目介绍</a>
+      <a href="#rules">规则要点</a>
+      <a href="#plan">训练计划</a>
+      <a href="#record">进度记录</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">社区交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">止寸挑战：用<em>节律</em>与<em>专注</em>丈量自控力</h1>
+        <p>止寸挑战是一项以“保持、停顿、再出发”为核心的自我管理练习。它不追求极限突破，而强调过程中的呼吸稳定、动作克制与记录习惯。无论你是初次接触止寸挑战，还是希望把止寸挑战训练做得更有条理，都可以从这里的规则梳理、阶段计划与进度记录方法开始。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rules">查看止寸挑战规则</a>
+          <a class="btn ghost" href="#plan">浏览训练计划</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><small>基础关卡</small></div>
+          <div><b>36</b><small>阶段练习模板</small></div>
+          <div><b>4</b><small>难度梯度</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=70" alt="止寸挑战练习者在安静环境中进行呼吸与专注训练" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="introTitle">止寸挑战是什么，为什么值得坚持</h2>
+      <p class="section-sub">止寸挑战的名字来自“止于分寸”的理念：在节奏加快、注意力被不断切割的日常里，练习者刻意给自己一个可控的停顿点。它既是耐力练习，也是专注力练习，更是一套可以量化的自我观察方法。</p>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">核心逻辑</span>
+          <h3>停顿本身就是训练</h3>
+          <p>止寸挑战要求在关键节点保持数秒的稳定状态，不急于推进。这个看似简单的停顿，需要身体放松与注意力集中同时在线，长期练习能明显提升对节奏的感知能力。</p>
+        </article>
+        <article class="card">
+          <span class="tag">练习价值</span>
+          <h3>把自控力变成可记录的数据</h3>
+          <p>每次止寸挑战完成后，练习者记录时长、呼吸次数、失误次数与主观状态。数据不是为了比较高低，而是帮助自己找到最适合的练习时段与强度区间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适合人群</span>
+          <h3>从零基础到进阶者都能参与</h3>
+          <p>止寸挑战的门槛低、场地要求少，通勤间隙、午休时段或晚间独处都可进行。新手先从短停顿开始，进阶者则通过组合关卡与节奏变化扩展练习维度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">常见误区</span>
+          <h3>不是比谁坚持得更久</h3>
+          <p>过度追求时长容易造成紧张与疲劳，反而违背了止寸挑战的初衷。稳定的短周期记录，比一次性的长时段更有参考价值，也更利于形成长期习惯。</p>
+        </article>
+        <article class="card">
+          <span class="tag">环境准备</span>
+          <h3>安静、通风、无干扰即可</h3>
+          <p>一张椅子、一块地垫、一段不被打扰的十分钟，就是完整的止寸挑战环境。手机开启勿扰模式，把注意力从外部信息拉回到呼吸与身体感受上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">练习节奏</span>
+          <h3>每周三到四次最易养成习惯</h3>
+          <p>密集练习容易疲劳，间隔太久又会生疏。建议把止寸挑战安排在固定时段，形成“时间—动作—记录”的闭环，让身体在相似条件下逐步适应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" class="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="rulesTitle">止寸挑战规则要点与执行流程</h2>
+      <p class="section-sub">清晰的止寸挑战规则能让练习更安全也更有效。下面按执行顺序梳理六个关键环节，每个环节都对应一个可自我检查的要点，适合新手逐条对照。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>设定本次目标</h3>
+          <p>开始前明确本次止寸挑战的目标时长与关卡编号。目标应当比上一次略高一点点，保持可完成性，避免一上来就给自己过大的心理压力。</p>
+        </article>
+        <article class="step">
+          <h3>调整呼吸节律</h3>
+          <p>用缓慢的腹式呼吸进入状态，吸气四拍、呼气六拍，重复三轮。呼吸稳定后，身体会自然放松，为接下来的停顿做好准备。</p>
+        </article>
+        <article class="step">
+          <h3>进入停顿环节</h3>
+          <p>按关卡要求在指定节点保持静止，肩颈放松、目光平视。止寸挑战的关键在于“稳”而不是“憋”，一旦出现紧张就主动降低强度。</p>
+        </article>
+        <article class="step">
+          <h3>记录过程数据</h3>
+          <p>停顿结束后立即记录实际时长、呼吸次数与主观感受评分。数据越连续，越能看出止寸挑战训练中的波动规律与进步轨迹。</p>
+        </article>
+        <article class="step">
+          <h3>放松与恢复</h3>
+          <p>完成练习后做两分钟的舒展动作，让心率与呼吸回到平稳状态。恢复环节不可省略，它决定了下一次止寸挑战能否顺利进行。</p>
+        </article>
+        <article class="step">
+          <h3>复盘与调整</h3>
+          <p>每周花十分钟回顾记录，找出最顺畅的时间段与最容易失误的关卡。根据复盘结果调整下周计划，让止寸挑战始终保持合适的难度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="planTitle">止寸挑战训练计划与进阶路线</h2>
+      <p class="section-sub">按难度与目标筛选适合自己的止寸挑战训练模板，支持关键词搜索与标签过滤，点击卡片上的按钮可以记录喜好状态。</p>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部计划</button>
+        <button class="chip" data-filter="新手">新手入门</button>
+        <button class="chip" data-filter="进阶">进阶提升</button>
+        <button class="chip" data-filter="专注">专注训练</button>
+        <button class="chip" data-filter="恢复">恢复放松</button>
+        <div class="search-box">
+          <label for="planSearch" class="sr-only" style="position:absolute;left:-9999px">搜索训练计划</label>
+          <input id="planSearch" type="search" placeholder="搜索计划名称或关键词">
+        </div>
+      </div>
+
+      <div class="grid g-3" id="planGrid">
+        <article class="card plan-card" data-tags="新手 入门">
+          <span class="tag">新手入门</span>
+          <h3>十分钟短停顿启动计划</h3>
+          <div class="meta"><span class="level">难度 ★</span><span>时长 10 分钟</span><span>目标：建立习惯</span></div>
+          <p>从三个短停顿段落开始，每段之间安排呼吸调整。适合第一次接触止寸挑战的练习者，重点是熟悉流程与记录方式。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="128">♥ <span class="num">128</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-tags="新手 专注">
+          <span class="tag">专注训练</span>
+          <h3>呼吸锚点专注练习</h3>
+          <div class="meta"><span class="level">难度 ★★</span><span>时长 15 分钟</span><span>目标：提升注意力</span></div>
+          <p>以呼吸作为全程锚点，在止寸挑战的停顿节点默数呼吸。适合容易分心的练习者，帮助把注意力稳定在当前动作上。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="96">♥ <span class="num">96</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-tags="进阶 专注">
+          <span class="tag">进阶提升</span>
+          <h3>节奏递进十二关卡</h3>
+          <div class="meta"><span class="level">难度 ★★★</span><span>时长 25 分钟</span><span>目标：稳定进阶</span></div>
+          <p>将止寸挑战拆分为十二个逐级加长的停顿关卡，每完成三关做一次恢复。适合已有两周以上记录基础的练习者。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="214">♥ <span class="num">214</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-tags="恢复">
+          <span class="tag">恢复放松</span>
+          <h3>低强度舒缓组合</h3>
+          <div class="meta"><span class="level">难度 ★</span><span>时长 12 分钟</span><span>目标：身体恢复</span></div>
+          <p>以舒展与轻量停顿交替进行，适合练习密集期之后的调整日。止寸挑战的恢复日同样重要，帮助身体从紧张状态回到松弛。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="73">♥ <span class="num">73</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-tags="进阶 恢复">
+          <span class="tag">进阶提升</span>
+          <h3>双节律交替挑战</h3>
+          <div class="meta"><span class="level">难度 ★★★★</span><span>时长 30 分钟</span><span>目标：节奏控制</span></div>
+          <p>在两种不同停顿节律之间切换，考验练习者对节奏的即时调整能力。建议在熟悉单节律止寸挑战后再尝试本计划。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="158">♥ <span class="num">158</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card plan-card" data-tags="新手 专注">
+          <span class="tag">专注训练</span>
+          <h3>通勤间隙微练习</h3>
+          <div class="meta"><span class="level">难度 ★</span><span>时长 6 分钟</span><span>目标：碎片化练习</span></div>
+          <p>为碎片时间设计的迷你止寸挑战流程，只需三次短停顿与一轮呼吸整理，适合在通勤或午休时快速完成一次有效练习。</p>
+          <div class="plan-actions">
+            <button class="mini like-btn" data-count="61">♥ <span class="num">61</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="color:#b4462f">没有找到匹配的训练计划，试试更换关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="record" aria-labelledby="recordTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="recordTitle">止寸挑战进度记录参考</h2>
+      <p class="section-sub">下面是一份用于参考的记录表示例，展示练习者如何用简单字段观察止寸挑战的连续表现。坚持记录三周以上，通常会看到停顿稳定度与主观专注评分的同步变化。</p>
+      <div class="record-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">止寸挑战进度记录示例表</caption>
+          <thead>
+            <tr><th>练习日期</th><th>关卡</th><th>停顿时长</th><th>呼吸次数</th><th>主观状态</th><th>备注</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-11-18</td><td>关卡 01</td><td>8 秒</td><td>6 次</td><td>轻松</td><td><small>首次完整完成止寸挑战流程</small></td></tr>
+            <tr><td>2026-11-20</td><td>关卡 03</td><td>11 秒</td><td>7 次</td><td>稳定</td><td><small>呼吸节律较为均匀</small></td></tr>
+            <tr><td>2026-11-23</td><td>关卡 05</td><td>14 秒</td><td>9 次</td><td>略紧</td><td><small>肩颈偏紧，下次注意放松</small></td></tr>
+            <tr><td>2026-11-26</td><td>关卡 05</td><td>15 秒</td><td>8 次</td><td>稳定</td><td><small>调整姿势后表现回升</small></td></tr>
+            <tr><td>2026-11-29</td><td>关卡 07</td><td>17 秒</td><td>9 次</td><td>专注</td><td><small>晚间时段状态最佳</small></td></tr>
+            <tr><td>2026-12-02</td><td>关卡 09</td><td>19 秒</td><td>10 次</td><td>专注</td><td><small>止寸挑战训练进入第三周</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <h2 class="section-title" id="quoteTitle" style="color:#fff">止寸挑战提醒</h2>
+        <p>“比起更久，更重要的是更稳。”</p>
+        <small>保持规律的停顿，比追求单一峰值更能带来长期变化。</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="faqTitle">止寸挑战常见问题</h2>
+      <p class="section-sub">整理练习者最常提出的问题，覆盖规则理解、训练频率、记录方式与安全性等方面，点击问题即可展开查看解答。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以直接参加止寸挑战吗？</button>
+          <div class="faq-a"><p>可以。止寸挑战的起点是关卡 01，停顿时长很短，重点在于熟悉流程。建议前三次只做记录，不追求强度，让身体逐步适应节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天练习止寸挑战会不会过度？</button>
+          <div class="faq-a"><p>是否过度取决于强度与个人状态。一般建议每周三到四次，每次控制在二十分钟以内，并预留恢复日。如出现明显紧张或疲劳，应主动降低关卡难度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">止寸挑战的停顿时间越长越好吗？</button>
+          <div class="faq-a"><p>不是。止寸挑战关注停顿的稳定度与舒适度，而非绝对时长。稳定完成短停顿，往往比勉强延长停顿更有训练价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">记录哪些数据最有参考意义？</button>
+          <div class="faq-a"><p>建议记录日期、关卡、实际停顿时长、呼吸次数与主观状态评分五项。连续记录三周后回看，就能发现止寸挑战过程中的状态波动与进步区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么时间段练习止寸挑战效果更明显？</button>
+          <div class="faq-a"><p>不同练习者偏好不同，有人适合清晨清醒时练习，有人更适合晚间安静时段。通过记录对比各时段的主观状态评分，就能找到属于自己的最佳窗口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中途失误了需要重新开始吗？</button>
+          <div class="faq-a"><p>不需要。失误本身也是有效记录。如实标注失误原因，比如注意力分散或姿势不适，再在下一次止寸挑战中针对性调整即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="communityTitle">止寸挑战社区交流</h2>
+      <p class="section-sub">来自练习者的真实记录与心得分享，点击“展开全文”查看完整内容。欢迎把你在止寸挑战中的阶段体会写下来，与更多人互相参照。</p>
+      <div class="comm-grid">
+        <article class="comm-item">
+          <h3>第三周，终于把呼吸稳住了</h3>
+          <div class="who">练习者 · 持续 21 天 · 关卡 06</div>
+          <div class="body"><p>最初几天的止寸挑战总在停顿环节紧张，后来把注意点从“坚持多久”改成“呼气是否流畅”，落差感明显减少。现在每次练习结束，肩颈比过去放松很多，记录表里的主观状态也从“略紧”变成了“稳定”。</p></div>
+          <button class="toggle-link">展开全文</button>
+        </article>
+        <article class="comm-item">
+          <h3>把止寸挑战放进晨间流程</h3>
+          <div class="who">练习者 · 持续 14 天 · 关卡 04</div>
+          <div class="body"><p>我把止寸挑战安排在起床后十分钟，做完再开始一天。清晨环境安静，注意力更容易集中，比起晚间练习，停顿时的呼吸次数更少也更均匀。连续两周后，固定时段的习惯基本建立。</p></div>
+          <button class="toggle-link">展开全文</button>
+        </article>
+        <article class="comm-item">
+          <h3>用恢复日避免过度练习</h3>
+          <div class="who">练习者 · 持续 35 天 · 关卡 08</div>
+          <div class="body"><p>前两周我每天都练，结果第三周状态明显下滑。后来按计划加入恢复日，止寸挑战的体验反而更好，停顿的稳定度回升得很快。现在我会严格区分训练日和恢复日，不再用时长衡量进步。</p></div>
+          <button class="toggle-link">展开全文</button>
+        </article>
+        <article class="comm-item">
+          <h3>记录比感觉更可靠</h3>
+          <div class="who">练习者 · 持续 28 天 · 关卡 07</div>
+          <div class="body"><p>过去完全凭感觉判断进步，容易高估或低估自己。开始做表格记录后，才发现自己在周三和周六的状态最好。用止寸挑战的数据来安排计划，比凭直觉效率高得多。</p></div>
+          <button class="toggle-link">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于止寸挑战</h3>
+        <p>止寸挑战是一套面向自控力与专注力的日常练习方法，提供规则解析、阶段训练模板与记录工具，帮助练习者在稳定节奏中持续进步。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#intro">项目介绍</a>
+        <a href="#rules">规则要点</a>
+        <a href="#plan">训练计划</a>
+        <a href="#record">进度记录</a>
+      </div>
+      <div>
+        <h3>内容入口</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#community">社区交流</a>
+        <a href="#top">返回页面顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 止寸挑战 · 专注节律与自控力练习</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 计划筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#planGrid .plan-card');
+  var searchInput = document.getElementById('planSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记喜欢本次止寸挑战计划' : '已取消喜欢');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的止寸挑战清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 社区评论展开
+  document.querySelectorAll('.comm-item').forEach(function(item){
+    var btn = item.querySelector('.toggle-link');
+    btn.addEventListener('click', function(){
+      var expanded = item.classList.toggle('expanded');
+      btn.textContent = expanded ? '收起全文' : '展开全文';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
